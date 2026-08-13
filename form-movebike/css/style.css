@@ -42,5 +42,38 @@ form {
     background-color: white;
     padding: 15px;
     border: 1px , solid , #cccccc;
+    margin-bottom: 100px;
+    border-radius: 10px;
+
+}
+
+fieldset {
+
+    padding: 15px;
+    border: 1px , solid , #cccccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+
+}
+
+legend {
+
+    font-weight: bold;
+    font-size: 18px;
+    padding: 0 10px;
+
+}
+
+label {
+
+    display: inline-block;
+    margin-bottom: 10px;
+
+}
+
+p {
+
+    margin-bottom: 10px;
+    font-weight: bold;
 
 }
