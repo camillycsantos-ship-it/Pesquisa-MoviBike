@@ -78,7 +78,7 @@
                     <br><br>
 
                     <label for="userState">Estado:</label>
-                        <select name="userState">
+                    <select name="userState">
                         <option value="Acre"> Acre </option>
                         <option value="Alagoas"> Alagoas </option>
                         <option value="Amapa"> Amapá </option>
@@ -106,9 +106,64 @@
                         <option value="SãoPaulo"> São Paulo </option>
                         <option value="Sergipe"> Sergipe </option>
                         <option value="Tocantins"> Tocantins </option>
-                        </select>
+                    </select>
+                        <br><br>
+                </fieldset>
+
+                <fieldset>
+                    
+                    <legend>Hábitos</legend>
+
+                        <p>Redes Sociais</p>
+                        <input type="checkbox" name="social" value="instagram"/>
+                        <label for="social">Instagram</label>
+                        <br>
+
+                        <input type="checkbox" name="social" value="facebook"/>
+                        <label for="social">Facebook</label>
+                        <br>
+
+                        <input type="checkbox" name="social" value="x"/>
+                        <label for="social">X</label>
+                        <br>
+
+                        <input type="checkbox" name="social" value="linkedin"/>
+                        <label for="social">Linkedin</label><br><br>
+
+                        <label for="bikes">Tipo de Bike: </label>
+                        <input list="bikeTypes" name="bikes" type="text">
+                        <datalist id="bikeTypes">
+                            <option value="Urbana"></option>
+                            <option value="Mountain Bike"></option>
+                            <option value="Performance"></option>
+                            <option value="EBike"></option>
+                        </datalist>
+                        <br><br>
+
+                        <label for="favoriteColor">Cor Favorita: </label>
+                        <input type="color" name="favoriteColor">
 
                 </fieldset>
+
+                <fieldset>
+                    <legend>Opinião</legend>
+                    <p>O que você acha da qualidade do nosso serviço?</p>
+
+                    <input type="radio" name="userOpinion" value="otima">
+                    <label for="userOpinion">Ótima</label><br>
+
+                    <input type="radio" name="userOpinion" value="boa">
+                    <label for="userOpinion">Boa</label><br>
+
+                    <input type="radio" name="userOpinion" value="regular">
+                    <label for="userOpinion">Regular</label><br>
+                    
+                    <input type="radio" name="userOpinion" value="ruim">
+                    <label for="userOpinion">Ruim</label><br>
+                    
+
+                </fieldset>
+
             </form>
         </section>
         </header>
