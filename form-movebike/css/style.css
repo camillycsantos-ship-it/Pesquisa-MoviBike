@@ -1,0 +1,46 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+/*Estilo aplicado ao corpo do site*/
+
+body {
+
+    background-color: #f9f9f9;
+    font-family: "Work Sans", sans-serif;
+
+}
+
+main {
+
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+
+}
+
+header {
+
+    text-align: center;
+    margin-bottom: 25px;
+
+}
+
+h1 {
+
+    font-family: "Fjalla" , sans-serif;
+    font-size: 35px;
+
+}
+
+form {
+
+    background-color: white;
+    padding: 15px;
+    border: 1px , solid , #cccccc;
+
+}
