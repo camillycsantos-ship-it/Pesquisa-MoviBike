@@ -79,9 +79,73 @@ p {
 }
 
 input, select, textarea {
+
     width: 100%;
     padding: 10px;
     margin-bottom: 20px;
     border: 1px , solid , #cccccc;
     border-radius: 5px;
+
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+
+}
+
+textarea {
+
+    min-height: 100px;
+
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+
+    border-color: red;
+    border-width: 2px;
+
+}
+
+input[:type="color"], {
+
+    width: 40px;
+    height: 30px;
+    padding: 0;
+
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+
+    border-color: green;
+    border-width: 2px;
+
+}
+
+button {
+
+    width: 100px;
+    height: 30px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    cursor:pointer;
+
+}
+
+button[type="submit"]:hover {
+    background-color: rgb(0, 54, 0);
+    color: white;
+
+}
+
+
+button[type="reset"]:hover {
+    background-color: rgb(99, 0, 0);
+    color: white;
+
 }
